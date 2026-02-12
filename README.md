@@ -19,7 +19,6 @@
 
 **One Step Paws** is a full-stack website that provides an all-in-one solution for pet owners to access grooming, boarding, training, veterinary care, and more. The platform connects pet owners with service providers and allows seamless online booking.
 
-[Project GitHub Link](https://github.com/himanshuparghi13/One-Step-Paws-Home.git)
 
 ----------
 
